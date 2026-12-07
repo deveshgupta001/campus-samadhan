@@ -43,6 +43,7 @@ export function AutomationAdminTab({
 }: AutomationAdminTabProps) {
   const [subTab, setSubTab] = useState<'student' | 'admin'>('student');
   const [docType, setDocType] = useState<DocumentType>('Leave Application');
+  const [collegeName, setCollegeName] = useState('Campus Samadhan Institute of Technology');
   const [studentName, setStudentName] = useState('Aryan Kulkarni');
   const [rollNumber, setRollNumber] = useState('23CSE1084');
   const [department, setDepartment] = useState('Computer Science & Engineering');
@@ -173,7 +174,17 @@ export function AutomationAdminTab({
                   </button>
                 ))}
               </div>
-
+              <div>
+                <label className="mb-1 block text-slate-300">College / Institute Name</label>
+                <input
+                  type="text"
+                  required
+                  value={collegeName}
+                  onChange={(e) => setCollegeName(e.target.value)}
+                  placeholder="Enter your college or university name"
+                  className="w-full rounded-xl border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-white outline-none focus:border-indigo-400"
+                />
+              </div>
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="mb-1 block text-slate-300">Student Full Name</label>
@@ -312,7 +323,7 @@ export function AutomationAdminTab({
               <div className="rounded-2xl bg-white p-6 text-slate-900 shadow-inner">
                 <div className="border-b-2 border-indigo-600 pb-3 text-center">
                   <div className="text-sm font-extrabold tracking-wide text-slate-900">
-                    CAMPUS SAMADHAN INSTITUTE OF TECHNOLOGY
+                   {collegeName || 'CAMPUS SAMADHAN INSTITUTE OF TECHNOLOGY'}
                   </div>
                   <div className="text-[10px] text-slate-500">
                     Academic Affairs &amp; Student Administration Portal
