@@ -39,3 +39,6 @@
 4. **One-Click Deploy to Vercel**
    - Push this folder to GitHub or import directly in Vercel (`vercel --prod`).
    - Add `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, and optionally `GEMINI_API_KEY` in Vercel Environment Variables.
+## Assumptions
+- Live canteen and library crowd counts sync via Supabase (`canteen_status` table) and support external OpenCV/YOLO camera feeds.
+- Students and administrators access the unified dashboard via modern web browsers with real-time Supabase persistence.
