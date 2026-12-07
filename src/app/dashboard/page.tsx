@@ -611,20 +611,6 @@ function DashboardInner() {
                 );
               })}
             </nav>
-
-            <div className="mt-4 rounded-2xl border border-indigo-500/25 bg-indigo-500/10 p-3.5 text-[11px]">
-              <div className="font-bold text-indigo-200">Supabase + Vercel Ready</div>
-              <p className="mt-1 text-slate-400">
-                Click &quot;Demo Sync Mode&quot; or SQL badge anytime to copy full PostgreSQL +
-                Storage setup queries.
-              </p>
-              <button
-                onClick={() => setSqlModalOpen(true)}
-                className="mt-2.5 w-full rounded-xl bg-indigo-500 py-1.5 text-center font-bold text-white hover:bg-indigo-400"
-              >
-                View SQL Schema
-              </button>
-            </div>
           </div>
         </aside>
 
